@@ -138,7 +138,7 @@ export default function RegisterPage() {
 
         if (!signInResult?.ok) {
           setError("root", {
-            message: "Your account was created, but automatic sign-in failed. Please sign in.",
+            message: "Please sign in with your account password.",
           });
           return;
         }
@@ -146,7 +146,7 @@ export default function RegisterPage() {
         router.replace("/");
       } catch {
         setError("root", {
-          message: "Your account was created, but automatic sign-in failed. Please sign in.",
+          message: "Please sign in with your account password.",
         });
       }
     } catch {
