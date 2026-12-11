@@ -18,7 +18,7 @@ export async function POST(request: Request) {
         Authorization: `Bearer ${session.token}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ question, uris: [] }),
+      body: JSON.stringify({ question, uris: [], scope: "trr" }),
     });
 
     return await proxyRagResponse(response, "Failed to ask RAG session");

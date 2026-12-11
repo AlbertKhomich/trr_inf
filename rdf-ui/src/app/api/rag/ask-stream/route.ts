@@ -51,7 +51,7 @@ export async function POST(request: Request) {
         request.signal.addEventListener("abort", abort, { once: true });
 
         socket.on("open", () => {
-          socket.send(JSON.stringify({ question, uris: [] }));
+          socket.send(JSON.stringify({ question, uris: [], scope: "trr" }));
         });
 
         socket.on("message", (data) => {
